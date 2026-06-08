@@ -1,0 +1,6 @@
+aws_region    = "eu-west-1"
+project_id    = "cmtr-5bf61784"
+state_bucket  = "cmtr-5bf61784-tf-state-1780953539"
+state_key     = "infra.tfstate"
+instance_type = "t2.micro"
+instance_name = "cmtr-5bf61784-ec2-instance"
